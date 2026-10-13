@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nikhil Adapala — Flight Plan</title>
-<meta name="description" content="Nikhil Adapala — Aerospace Engineering & Mathematics, UT Austin. Software, robotics, and flight.">
+<meta name="description" content="Nikhil Adapala — Aerospace Engineering & Mathematics at UT Austin. Software, robotics, 316L additive-manufacturing research, and flight.">
 <meta name="theme-color" content="#6FA8C9">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nikhil Adapala — Flight Plan">
-<meta property="og:description" content="Aerospace Engineering & Mathematics at UT Austin. Student pilot. Builds space engines, robotic hands, and gravity simulators.">
+<meta property="og:description" content="Aerospace Engineering & Mathematics at UT Austin. Student pilot, builder, and undergraduate researcher studying 316L additive manufacturing.">
 <meta property="og:image" content="og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -33,7 +33,7 @@ try{
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=night-transition">
+<link rel="stylesheet" href="styles.css?v=research-lab">
 </head>
 <body>
 
@@ -46,6 +46,7 @@ try{
     <nav class="topnav" id="topnav" aria-label="Flight dash">
       <a href="#log">LOG</a>
       <a href="#builds">BUILDS</a>
+      <a href="#research">RESEARCH</a>
       <a href="#terminal">TERMINAL</a>
       <a href="#ratings">RATINGS</a>
       <a href="#panel">PANEL</a>
@@ -111,7 +112,7 @@ try{
           </div>
           <div class="plan-field">
             <span class="field-label">Route</span>
-            <span class="field-value">software &#8594; robotics &#8594; flight</span>
+            <span class="field-value">software &#8594; robotics &#8594; materials research &#8594; flight</span>
           </div>
           <div class="plan-field">
             <span class="field-label">Remarks</span>
@@ -177,9 +178,25 @@ try{
     <div class="section-inner">
       <div class="waypoint-marker"><span class="wp-num">01</span><span class="wp-label">Waypoint</span></div>
       <h2 class="section-title">Pilot logbook</h2>
-      <p class="section-lede">Two internships, logged like flight time — where I flew, and what I flew.</p>
+      <p class="section-lede">One current research lab and two internships, logged like flight time — where I worked and what I worked on.</p>
 
       <div class="logbook">
+        <a class="log-entry log-entry-research" href="#research">
+          <div class="log-meta">
+            <span class="log-date">Fall 2026 &ndash; Present</span>
+            <span class="log-role">Undergraduate Researcher</span>
+          </div>
+          <div class="log-body">
+            <h3>Nanoscale Design and Manufacturing Laboratory</h3>
+            <p class="log-loc">The University of Texas at Austin</p>
+            <ul>
+              <li>Study LP-PBF print quality in 316L and IN718 using infrared melt-pool data.</li>
+              <li>Investigate how laser power relates to lack-of-fusion and keyhole porosity.</li>
+              <li>Printed, sectioned, and mounted 316L blocks; polishing and SEM measurement are next.</li>
+            </ul>
+            <span class="tap-hint">Explore the research workbench &#8594;</span>
+          </div>
+        </a>
         <article class="log-entry" data-modal="traderoots" role="button" tabindex="0">
           <div class="log-meta">
             <span class="log-date">Summer 2025</span>
@@ -288,11 +305,77 @@ try{
     </div>
   </section>
 
-  <!-- ============ WAYPOINT 3 : TERMINAL ============ -->
+  <!-- ============ WAYPOINT 3 : RESEARCH ============ -->
+  <section class="section research-section" id="research">
+    <div class="section-inner">
+      <div class="waypoint-marker"><span class="wp-num wp-amber">03</span><span class="wp-label">Waypoint</span></div>
+      <div class="research-heading">
+        <div>
+          <h2 class="section-title">Research</h2>
+          <p class="section-lede">What does laser power leave behind inside a printed metal part? I’m helping answer that question, one 316L stainless-steel cross section at a time.</p>
+        </div>
+        <div class="research-affiliation">
+          <span>Fall 2026 · Current</span>
+          <strong>Undergraduate Researcher</strong>
+          <span>Nanoscale Design and Manufacturing Laboratory<br>The University of Texas at Austin</span>
+        </div>
+      </div>
+
+      <div class="research-context">
+        <p>We printed small 316L blocks with laser powder bed fusion (LP-PBF) at different laser powers. After water cutting and mounting their cross sections, the next steps are polishing across six machines and inspecting the metal under a scanning electron microscope (SEM). We’ll measure porosity in each block, compare the results, and document what we find.</p>
+        <p>My broader lab work also connects infrared melt-pool measurements to print quality in 316L and IN718, including lack-of-fusion and keyhole porosity.</p>
+      </div>
+
+      <div class="research-workbench" id="researchWorkbench">
+        <div class="research-workbench-head">
+          <div><span class="research-overline">Specimen workbench</span><h3>Follow the sample</h3></div>
+          <p>Select a stage to see how a printed block becomes a measurable cross section.</p>
+        </div>
+        <div class="research-stages" role="group" aria-label="Research process stages">
+          <button type="button" class="research-stage is-active" data-research-stage="print" aria-pressed="true"><span>01</span> Print <small>Completed</small></button>
+          <button type="button" class="research-stage" data-research-stage="cut" aria-pressed="false"><span>02</span> Cut <small>Completed</small></button>
+          <button type="button" class="research-stage" data-research-stage="mount" aria-pressed="false"><span>03</span> Mount <small>Completed</small></button>
+          <button type="button" class="research-stage" data-research-stage="polish" aria-pressed="false"><span>04</span> Polish <small>Next</small></button>
+          <button type="button" class="research-stage" data-research-stage="inspect" aria-pressed="false"><span>05</span> Inspect <small>Planned</small></button>
+        </div>
+        <div class="research-bench-body">
+          <div class="research-visual">
+            <div class="research-visual-top"><span id="researchVisualLabel">LP-PBF build chamber</span><span>316L / schematic</span></div>
+            <svg id="researchSpecimen" viewBox="0 0 560 320" role="img" aria-label="Illustration of a 316L block being printed by laser powder bed fusion"></svg>
+            <p class="research-figure-note">Interactive schematic, not a photograph or measured sample data.</p>
+          </div>
+          <div class="research-stage-detail" aria-live="polite">
+            <span class="research-status" id="researchStatus">Completed</span>
+            <h4 id="researchStageTitle">Print at varied laser powers</h4>
+            <p id="researchStageCopy">LP-PBF fuses 316L powder layer by layer. The blocks were printed at different laser powers so their cross sections can later be compared.</p>
+            <div class="research-control" id="researchPolishControl" hidden>
+              <label for="researchPolish">Preview six polishing machines <output id="researchPolishValue">0 / 6</output></label>
+              <input id="researchPolish" type="range" min="0" max="6" value="0">
+              <p>Move through the planned polishing sequence to see why the surface needs to become smooth before inspection.</p>
+            </div>
+            <div class="research-control" id="researchInspectControl" hidden>
+              <label for="researchFocus">Focus the example SEM view <output id="researchFocusValue">50%</output></label>
+              <input id="researchFocus" type="range" min="0" max="100" value="50">
+              <button type="button" class="research-annotation" id="researchAnnotations" aria-pressed="false">Show possible pore types</button>
+              <div class="research-pore-key" id="researchPoreKey" hidden>
+                <span><i class="research-pore-lof" aria-hidden="true"></i> Irregular void: possible lack of fusion</span>
+                <span><i class="research-pore-keyhole" aria-hidden="true"></i> Rounded void: possible keyhole porosity</span>
+              </div>
+              <p>Example shapes only. No porosity results are available yet.</p>
+            </div>
+            <div class="research-next" id="researchNext">Next: expose the interior with a water cut.</div>
+          </div>
+        </div>
+      </div>
+      <p class="research-caveat">Analysis in progress. Actual laser-power settings, microscope images, measured porosity, and conclusions will be added when available.</p>
+    </div>
+  </section>
+
+  <!-- ============ WAYPOINT 4 : TERMINAL ============ -->
   <section class="section terminal-section" id="terminal">
     <div class="runway" aria-hidden="true"></div>
     <div class="section-inner">
-      <div class="waypoint-marker"><span class="wp-num wp-green">03</span><span class="wp-label">Waypoint</span></div>
+      <div class="waypoint-marker"><span class="wp-num wp-green">04</span><span class="wp-label">Waypoint</span></div>
       <h2 class="section-title">Terminal</h2>
       <p class="section-lede">Every repository, live from GitHub — arrivals and departures. Tap a row to open it.</p>
 
@@ -308,10 +391,10 @@ try{
     </div>
   </section>
 
-  <!-- ============ WAYPOINT 4 : RATINGS ============ -->
+  <!-- ============ WAYPOINT 5 : RATINGS ============ -->
   <section class="section" id="ratings">
     <div class="section-inner">
-      <div class="waypoint-marker"><span class="wp-num wp-amber">04</span><span class="wp-label">Waypoint</span></div>
+      <div class="waypoint-marker"><span class="wp-num wp-amber">05</span><span class="wp-label">Waypoint</span></div>
       <h2 class="section-title">Ratings &amp; certificates</h2>
       <div class="ratings-row">
         <div class="rating-card">
@@ -337,10 +420,10 @@ try{
     </div>
   </section>
 
-  <!-- ============ WAYPOINT 4 : INSTRUMENT PANEL ============ -->
+  <!-- ============ WAYPOINT 6 : INSTRUMENT PANEL ============ -->
   <section class="section section-alt" id="panel">
     <div class="section-inner">
-      <div class="waypoint-marker"><span class="wp-num wp-blue">05</span><span class="wp-label">Waypoint</span></div>
+      <div class="waypoint-marker"><span class="wp-num wp-blue">06</span><span class="wp-label">Waypoint</span></div>
       <h2 class="section-title">Instrument panel</h2>
       <p class="section-lede">What's on board.</p>
 
@@ -367,16 +450,17 @@ try{
     </div>
   </section>
 
-  <!-- ============ WAYPOINT 5 : BRIEFING ============ -->
+  <!-- ============ WAYPOINT 7 : BRIEFING ============ -->
   <section class="section" id="briefing">
     <div class="section-inner">
-      <div class="waypoint-marker"><span class="wp-num wp-magenta">06</span><span class="wp-label">Waypoint</span></div>
+      <div class="waypoint-marker"><span class="wp-num wp-magenta">07</span><span class="wp-label">Waypoint</span></div>
       <h2 class="section-title">Request a briefing</h2>
-      <p class="section-lede">Ask something about the projects, the background, or the flight training. Type a question, or tap one.</p>
+      <p class="section-lede">Ask something about the builds, research, background, or flight training. Type a question, or tap one.</p>
 
       <div class="briefing-box">
         <div class="briefing-chips">
           <button type="button" class="chip-btn" data-q="What have you built?">What have you built?</button>
+          <button type="button" class="chip-btn" data-q="What research are you doing?">What research are you doing?</button>
           <button type="button" class="chip-btn" data-q="Are you actually a pilot?">Are you actually a pilot?</button>
           <button type="button" class="chip-btn" data-q="What are you studying?">What are you studying?</button>
           <button type="button" class="chip-btn" data-q="What was your internship experience?">Internship experience?</button>
@@ -397,10 +481,10 @@ try{
     </div>
   </section>
 
-  <!-- ============ WAYPOINT 7 : PATTERN WORK (LANDING GAME) ============ -->
+  <!-- ============ WAYPOINT 8 : PATTERN WORK (LANDING GAME) ============ -->
   <section class="section section-alt" id="pattern">
     <div class="section-inner">
-      <div class="waypoint-marker"><span class="wp-num wp-green">07</span><span class="wp-label">Waypoint</span></div>
+      <div class="waypoint-marker"><span class="wp-num wp-green">08</span><span class="wp-label">Waypoint</span></div>
       <h2 class="section-title">Your turn: land it</h2>
       <p class="section-lede">Fly the final approach into Austin. Keep two white and two red on the PAPI lights beside the runway, ride out the gusts, and flare just before the wheels touch.</p>
 
@@ -422,10 +506,10 @@ try{
     </div>
   </section>
 
-  <!-- ============ WAYPOINT 8 : AIRPORTS VISITED ============ -->
+  <!-- ============ WAYPOINT 9 : AIRPORTS VISITED ============ -->
   <section class="section" id="destinations">
     <div class="section-inner">
-      <div class="waypoint-marker"><span class="wp-num wp-blue">08</span><span class="wp-label">Waypoint</span></div>
+      <div class="waypoint-marker"><span class="wp-num wp-blue">09</span><span class="wp-label">Waypoint</span></div>
       <h2 class="section-title">Airports I've visited</h2>
       <p class="section-lede">Twelve fields I've visited, plus nearby places still on the list. Select a field to explore the chart.</p>
       <div class="map-toolbar" aria-label="Map layers">
@@ -825,9 +909,10 @@ try{
   </div>
 </div>
 
-<script src="cockpit.js?v=night-transition"></script>
-<script src="script.js"></script>
+<script src="cockpit.js?v=research-lab"></script>
+<script src="script.js?v=research-lab"></script>
 <script src="game.js"></script>
 <script src="airport-map.js?v=night-transition"></script>
+<script src="research.js?v=research-lab"></script>
 </body>
 </html>

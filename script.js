@@ -80,6 +80,11 @@ function splitIntoSentences(text){
 
   const topics = [
     {
+      keys: ['research', 'laboratory', 'lab', '316l', 'laser powder', 'lp-pbf', 'porosity', 'microscope', 'sem'],
+      title: 'RESEARCH IN PROGRESS',
+      body: 'I’m an Undergraduate Researcher at the Nanoscale Design and Manufacturing Laboratory at UT Austin. We printed 316L stainless-steel blocks by laser powder bed fusion at varied laser powers, water-cut and mounted the cross sections, and plan to polish them using six machines before SEM inspection. We’ll measure porosity and report what we find. The Research section has an interactive walk-through; measured results are still pending.'
+    },
+    {
       keys: ['built', 'built?', 'project', 'projects', 'work on', 'made', 'portfolio'],
       title: 'BUILDS ON FILE',
       body: 'Four solo builds: StarForge, a procedural 3D space engine generating full star systems from one seed; an N-body orbital mechanics simulator with a symplectic leapfrog integrator running at 60 FPS; a 5-DOF robotic hand controlled by either hand gestures or speech-to-ASL fingerspelling; and a multimodal deep learning study that cut equity forecast error 34% by fusing market data with FinBERT sentiment. See the Builds section above for the full manifest.'
@@ -153,7 +158,7 @@ function splitIntoSentences(text){
 
   const fallback = {
     title: 'NO MATCH ON FILE',
-    body: 'That one\'s not in the briefing database yet. Try asking about builds, flight training, education, internships, or how to get in touch — or just email adapalanikhil@gmail.com directly.'
+    body: 'That one\'s not in the briefing database yet. Try asking about builds, research, flight training, education, internships, or how to get in touch — or just email adapalanikhil@gmail.com directly.'
   };
 
   function render(question, topic){
