@@ -469,7 +469,7 @@
   const railPlane = document.getElementById('routePlane');
   const barFill = document.getElementById('routeBarFill');
   const WAYPOINTS = [
-    ['top', 'Departure: Austin'], ['log', 'Logbook'], ['builds', 'Builds'], ['research', 'Research'], ['terminal', 'Terminal'],
+    ['top', 'Departure: Austin'], ['path', 'Flight path'], ['log', 'Logbook'], ['builds', 'Builds'], ['research', 'Research'], ['terminal', 'Terminal'],
     ['ratings', 'Ratings'], ['panel', 'Instrument panel'], ['briefing', 'Briefing'],
     ['pattern', 'Land it'], ['destinations', 'Routes flown'], ['destination', 'Arrival: control tower']
   ];
