@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nikhil Adapala — Flight Plan</title>
 <meta name="description" content="Nikhil Adapala — Aerospace Engineering & Mathematics at UT Austin. Software, robotics, 316L additive-manufacturing research, and flight.">
-<meta name="theme-color" content="#6FA8C9">
+<meta name="theme-color" content="#7EC3FF">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nikhil Adapala — Flight Plan">
 <meta property="og:description" content="Aerospace Engineering & Mathematics at UT Austin. Student pilot, builder, and undergraduate researcher studying 316L additive manufacturing.">
@@ -32,8 +32,9 @@ try{
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=research-lab">
+<link rel="stylesheet" href="bubbly.css?v=1">
 </head>
 <body>
 
@@ -92,51 +93,22 @@ try{
       </a>
     </div>
     <div class="hero-inner">
-      <div class="plan-card">
-        <div class="plan-head">
-          <span>FLIGHT PLAN</span>
-          <span class="plan-head-sub">FORM 7233-1 · VFR</span>
-        </div>
-        <div class="plan-grid">
-          <div class="plan-field">
-            <span class="field-label">Pilot</span>
-            <span class="field-value">Nikhil Adapala</span>
-          </div>
-          <div class="plan-field">
-            <span class="field-label">Aircraft type</span>
-            <span class="field-value">B.S. Aerospace Engineering + B.S. Mathematics</span>
-          </div>
-          <div class="plan-field">
-            <span class="field-label">Departure point</span>
-            <span class="field-value">Austin, Texas</span>
-          </div>
-          <div class="plan-field">
-            <span class="field-label">Route</span>
-            <span class="field-value">software &#8594; robotics &#8594; materials research &#8594; flight</span>
-          </div>
-          <div class="plan-field">
-            <span class="field-label">Remarks</span>
-            <span class="field-value">Student pilot, en route to a Private Pilot's License.</span>
-          </div>
-          <div class="plan-field">
-            <span class="field-label">Weather, live</span>
-            <span class="field-value">
-              <span class="metar" id="metarLine">Fetching KAUS weather&hellip;</span>
-              <span class="metar-plain" id="metarPlain"></span>
-              <span class="weather-source">METAR-style display from <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>, not official airport weather.</span>
-            </span>
-          </div>
-        </div>
-      </div>
-
       <div class="hero-title-block">
-        <h1 class="hero-title">Nikhil<br>Adapala</h1>
-        <p class="hero-sub">I build the things I'd want to fly, orbit, and hold in my hands — then I go learn to fly the real thing.</p>
+        <span class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Now: studying 3D-printed steel in a UT Austin lab</span>
+        <h1 class="hero-title"><span class="hero-hi">Hey, I'm</span> <span class="hero-name">Nikhil Adapala</span></h1>
+        <p class="hero-rotator" aria-label="I build space engines, robotic hands, gravity simulators, and ML forecasters.">I build <span class="rotator" id="heroRotator" data-words="space engines|robotic hands|gravity simulators|ML forecasters|landing games" aria-hidden="true">space engines</span></p>
+        <p class="hero-sub">I study aerospace engineering and math at UT Austin. I write physics engines, wire up robots, research how lasers leave pores in printed metal, and I'm training for my private pilot's license.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#builds">See what I've built</a>
           <a class="btn btn-ghost" href="#briefing">Ask me something</a>
           <button type="button" class="btn btn-ghost" id="flybyBtn">Request a flyby</button>
         </div>
+        <ul class="hero-stats" aria-label="Quick numbers">
+          <li><strong data-count="4.00" data-decimals="2">4.00</strong><span>GPA, two majors</span></li>
+          <li><strong data-count="30" data-suffix="k+">30k+</strong><span>users on code I shipped</span></li>
+          <li><strong data-count="34" data-suffix="%">34%</strong><span>less forecast error</span></li>
+          <li><strong data-count="12">12</strong><span>airports visited</span></li>
+        </ul>
         <form class="checkin" id="checkinForm" autocomplete="off">
           <label class="checkin-label" for="checkinName">Passenger check-in</label>
           <div class="checkin-row">
@@ -149,6 +121,44 @@ try{
           <p class="checkin-phonetic" id="checkinPhonetic"></p>
           <button type="button" class="checkin-reset" id="checkinReset">Not you? Check in again</button>
         </div>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-head">
+          <span>Boarding pass</span>
+          <span class="plan-head-sub">AUS &#8594; ANYWHERE</span>
+        </div>
+        <div class="plan-grid">
+          <div class="plan-field">
+            <span class="field-label">Passenger</span>
+            <span class="field-value">Nikhil Adapala</span>
+          </div>
+          <div class="plan-field">
+            <span class="field-label">Studying</span>
+            <span class="field-value">Aerospace Engineering + Mathematics, UT Austin '29</span>
+          </div>
+          <div class="plan-field">
+            <span class="field-label">Right now</span>
+            <span class="field-value">Researching laser powder bed fusion in 316L steel</span>
+          </div>
+          <div class="plan-field">
+            <span class="field-label">In the hangar</span>
+            <span class="field-value">StarForge, an N-body sim, a robotic hand</span>
+          </div>
+          <div class="plan-field">
+            <span class="field-label">Next stop</span>
+            <span class="field-value">Private pilot's license</span>
+          </div>
+          <div class="plan-field">
+            <span class="field-label">Austin weather</span>
+            <span class="field-value">
+              <span class="metar" id="metarLine">Fetching KAUS weather&hellip;</span>
+              <span class="metar-plain" id="metarPlain"></span>
+              <span class="weather-source">METAR-style display from <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>, not official airport weather.</span>
+            </span>
+          </div>
+        </div>
+        <div class="plan-barcode" aria-hidden="true"></div>
       </div>
 
       <svg class="compass" viewBox="0 0 400 400" aria-hidden="true">
@@ -168,8 +178,64 @@ try{
       </svg>
     </div>
     <div class="scroll-cue" aria-hidden="true">
-      <span>flight plan filed — scroll for logbook</span>
+      <span>scroll for the logbook</span>
       <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ============ FLIGHT PATH : JOURNEY DIAGRAM ============ -->
+  <section class="section journey-section" id="path">
+    <div class="section-inner">
+      <div class="waypoint-marker"><span class="wp-num wp-blue">00</span><span class="wp-label">Route so far</span></div>
+      <h2 class="section-title">Flight path</h2>
+      <p class="section-lede">From my first internship to the lab I'm in now, plotted like a cross-country flight. Scroll and the plane follows along.</p>
+
+      <div class="journey" id="journey">
+        <svg class="journey-svg" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="journeyGrad" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="var(--blue)"/>
+              <stop offset=".5" stop-color="var(--magenta)"/>
+              <stop offset="1" stop-color="var(--amber)"/>
+            </linearGradient>
+          </defs>
+          <path class="journey-track" d="M 40 150 C 140 150, 160 60, 240 60 S 360 150, 440 140 S 560 40, 640 50 S 760 150, 840 120 S 930 40, 970 40"/>
+          <path class="journey-line" id="journeyLine" d="M 40 150 C 140 150, 160 60, 240 60 S 360 150, 440 140 S 560 40, 640 50 S 760 150, 840 120 S 930 40, 970 40"/>
+        </svg>
+        <img class="journey-plane" id="journeyPlane" src="plane-icon.png" alt="" aria-hidden="true">
+        <ol class="journey-stops">
+          <li class="journey-stop" data-icon="code" style="--x:4%;--y:75%">
+            <span class="journey-when">Spring 2024</span>
+            <strong>HearingTracker</strong>
+            <span>First internship: a recommender for 30k+ users</span>
+          </li>
+          <li class="journey-stop" data-icon="city" style="--x:24%;--y:30%">
+            <span class="journey-when">Summer 2025</span>
+            <strong>City of Austin</strong>
+            <span>Led TradeRoots, won the Entrepreneurship Award</span>
+          </li>
+          <li class="journey-stop" data-icon="chart" style="--x:44%;--y:70%">
+            <span class="journey-when">Summer 2025</span>
+            <strong>Financial AI research</strong>
+            <span>FinBERT + market data, R&sup2; doubled to 0.68</span>
+          </li>
+          <li class="journey-stop" data-icon="rocket" style="--x:64%;--y:25%">
+            <span class="journey-when">Summer 2026</span>
+            <strong>Build season</strong>
+            <span>StarForge, the N-body sim, and a robotic hand</span>
+          </li>
+          <li class="journey-stop" data-icon="flask" style="--x:84%;--y:60%">
+            <span class="journey-when">Fall 2026</span>
+            <strong>UT Austin lab</strong>
+            <span>316L porosity research in the NDML</span>
+          </li>
+          <li class="journey-stop journey-stop-next" data-icon="plane" style="--x:97%;--y:20%">
+            <span class="journey-when">Up next</span>
+            <strong>Pilot's license</strong>
+            <span>Then a B.S. in two majors, Spring 2029</span>
+          </li>
+        </ol>
+      </div>
     </div>
   </section>
 
@@ -914,5 +980,6 @@ try{
 <script src="game.js"></script>
 <script src="airport-map.js?v=night-transition"></script>
 <script src="research.js?v=research-lab"></script>
+<script src="bubbly.js?v=1"></script>
 </body>
 </html>
